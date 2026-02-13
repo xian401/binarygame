@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>gelaaaaa</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin: 50px; }
+        #envelope { display: block; }
+        #message { display: none; color: green; font-size: 1.2em; }
+        input { padding: 10px; margin: 10px; }
+        button { padding: 10px 20px; }
+    </style>
+</head>
+<body>
+    <h1>GUESS THE BINARY</h1>
+    <div id="envelope">
+        <p>10100100110000101</p>
+        <input id="passcode" placeholder="Enter you answer here" />
+        <button onclick="checkPasscode()">SUBMIT</button>
+    </div>
+<table style="margin: 20px auto; border-collapse: collapse;">
+        <tr>
+            <td style="border: 1px solid #ccc; padding: 10px;">Hint 1: The answer must be a 5 digit numbers.</td>
+            <td style="border: 1px solid #ccc; padding: 10px;">Hint 2: The last digit number is 7.  </td>
+            
+
+        </tr>
+    
+
+
+</table>
+
+    <div id="message">
+        <p>Congratulations! Here's your reward for me love, iloveyou: <a href="https://xian401.github.io/channnnn/"><button>CLICK ME</button></a> ."</p>
+    </div>
+
+    <script>
+        function checkPasscode() {
+            const passcode = document.getElementById('passcode').value;
+            const correctPasscode = '84357'; // Change this to your desired passcode
+            if (passcode === correctPasscode) {
+                document.getElementById('envelope').style.display = 'none';
+                document.getElementById('message').style.display = 'block';
+            } else {
+                alert('Incorrect answer. Try again!');
+            }
+        }
+    </script>
+</body>
+</html>
